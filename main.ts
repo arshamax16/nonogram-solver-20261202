@@ -723,7 +723,7 @@ function budgetFor(cells: number): { probe: number; dfs: number } {
   if (cells <= 600) return { probe: 15000, dfs: 2000 };
   if (cells <= 1600) return { probe: 40000, dfs: 6000 };
   if (cells <= 2600) return { probe: 80000, dfs: 10000 };
-  return { probe: 12000, dfs: 800 };
+  return { probe: 12000, dfs: 400 };
 }
 
 function solvePuzzle(p: Puzzle): { grid: Int8Array; solved: boolean; nodes: number } {
